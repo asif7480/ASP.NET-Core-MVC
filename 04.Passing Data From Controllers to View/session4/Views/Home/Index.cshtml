@@ -1,0 +1,26 @@
+﻿@* @model session4.Models.Employee; *@
+@model List<Employee>
+
+<div class="container">
+    <h2>Employee Profile</h2>
+
+    @* <ul>
+        <li>EmpId: @Model.Id</li>
+        <li>EmpName: @Model.EmployeeName</li>
+        <li>Department: @Model.Department</li>
+        <li>Salary: @Model.Salary</li>
+    </ul> *@
+
+
+    @foreach(var employee in Model)
+    {
+        <ul>
+            <li>EmpId: @employee.Id</li>
+            <li>EmpName: @employee.EmployeeName</li>
+            <li>Department: @employee.Department</li>
+            <li>Salary: @employee.Salary</li>
+        </ul>
+        
+    }
+
+</div>

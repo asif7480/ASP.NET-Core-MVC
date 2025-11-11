@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\views\\dashboard\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\views\\dashboard\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\views\\dashboard\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\views\\dashboard\\categories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\views\\dashboard\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\views\\dashboard\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\views\\user\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\views\\user\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\views\\user\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\views\\user\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\views\\user\\blog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\views\\user\\blog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\views\\user\\services.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\views\\user\\services.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\views\\user\\shop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\views\\user\\shop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\templateintegration\\templateintegration\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85586C61-4D8D-47B4-B6AD-A9E59F069BEC}|TemplateIntegration\\TemplateIntegration.csproj|solutionrelative:templateintegration\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\Dashboard\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Views\\Dashboard\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\Dashboard\\_ViewStart.cshtml",
+              "RelativeToolTip": "TemplateIntegration\\Views\\Dashboard\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:48:18.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Products.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\Dashboard\\Products.cshtml",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Views\\Dashboard\\Products.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\Dashboard\\Products.cshtml",
+              "RelativeToolTip": "TemplateIntegration\\Views\\Dashboard\\Products.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:46:23.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "TemplateIntegration\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:44:44.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "TemplateIntegration\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:42:58.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Categories.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\Dashboard\\Categories.cshtml",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Views\\Dashboard\\Categories.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\Dashboard\\Categories.cshtml",
+              "RelativeToolTip": "TemplateIntegration\\Views\\Dashboard\\Categories.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:46:50.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "TemplateIntegration\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:43:28.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "TemplateIntegration\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:43:22.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\User\\About.cshtml",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Views\\User\\About.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\User\\About.cshtml",
+              "RelativeToolTip": "TemplateIntegration\\Views\\User\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:21:28.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TemplateIntegration\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:24:58.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Blog.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\User\\Blog.cshtml",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Views\\User\\Blog.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\User\\Blog.cshtml",
+              "RelativeToolTip": "TemplateIntegration\\Views\\User\\Blog.cshtml",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAIwPAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:21:55.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Services.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\User\\Services.cshtml",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Views\\User\\Services.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\User\\Services.cshtml",
+              "RelativeToolTip": "TemplateIntegration\\Views\\User\\Services.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:21:42.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Shop.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\User\\Shop.cshtml",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Views\\User\\Shop.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\User\\Shop.cshtml",
+              "RelativeToolTip": "TemplateIntegration\\Views\\User\\Shop.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:21:17.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Program.cs",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Program.cs",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Program.cs",
+              "RelativeToolTip": "TemplateIntegration\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:19:45.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\User\\Contact.cshtml",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Views\\User\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\User\\Contact.cshtml",
+              "RelativeToolTip": "TemplateIntegration\\Views\\User\\Contact.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAUwG4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:22:05.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "TemplateIntegration\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:21:06.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "TemplateIntegration\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\TemplateIntegration\\TemplateIntegration\\Controllers\\UserController.cs",
+              "RelativeToolTip": "TemplateIntegration\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:20:15.049Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|e:\\asp.net core mvc lectures\\08.authentication\\authentication\\authentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|solutionrelative:authentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|e:\\asp.net core mvc lectures\\08.authentication\\authentication\\authentication\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|solutionrelative:authentication\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|e:\\asp.net core mvc lectures\\08.authentication\\authentication\\authentication\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|solutionrelative:authentication\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|e:\\asp.net core mvc lectures\\08.authentication\\authentication\\authentication\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|solutionrelative:authentication\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|e:\\asp.net core mvc lectures\\08.authentication\\authentication\\authentication\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|solutionrelative:authentication\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|e:\\asp.net core mvc lectures\\08.authentication\\authentication\\authentication\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|solutionrelative:authentication\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|e:\\asp.net core mvc lectures\\08.authentication\\authentication\\authentication\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|solutionrelative:authentication\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|e:\\asp.net core mvc lectures\\08.authentication\\authentication\\authentication\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|solutionrelative:authentication\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Migrations\\20251028175430_addedAppUser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Authentication\\Migrations\\20251028175430_addedAppUser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|e:\\asp.net core mvc lectures\\08.authentication\\authentication\\authentication\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|solutionrelative:authentication\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|e:\\asp.net core mvc lectures\\08.authentication\\authentication\\authentication\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{578D7DC0-6CED-46B2-88D4-625D2ABA0048}|Authentication\\Authentication.csproj|solutionrelative:authentication\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Authentication\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Authentication\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwEwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T17:18:04.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Authentication\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "Authentication\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T17:23:59.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Views\\Account\\Index.cshtml",
+              "RelativeDocumentMoniker": "Authentication\\Views\\Account\\Index.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Views\\Account\\Index.cshtml",
+              "RelativeToolTip": "Authentication\\Views\\Account\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T17:20:19.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Authentication\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Authentication\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T17:02:27.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Authentication\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "Authentication\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T17:25:24.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Authentication\\Views\\Account\\Login.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Authentication\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T17:20:00.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Authentication\\Views\\Account\\Register.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Authentication\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T17:18:43.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Program.cs",
+              "RelativeDocumentMoniker": "Authentication\\Program.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Program.cs",
+              "RelativeToolTip": "Authentication\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T17:05:41.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Authentication\\Models\\ApplicationUser.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Authentication\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T17:01:25.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251028175430_addedAppUser.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Migrations\\20251028175430_addedAppUser.cs",
+              "RelativeDocumentMoniker": "Authentication\\Migrations\\20251028175430_addedAppUser.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Migrations\\20251028175430_addedAppUser.cs",
+              "RelativeToolTip": "Authentication\\Migrations\\20251028175430_addedAppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T17:54:30.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Authentication\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\08.Authentication\\Authentication\\Authentication\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Authentication\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC8AAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T17:39:06.352Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

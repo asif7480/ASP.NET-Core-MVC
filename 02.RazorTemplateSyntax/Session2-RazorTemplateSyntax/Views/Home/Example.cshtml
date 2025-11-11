@@ -1,0 +1,39 @@
+﻿@{
+    string username = "Asif Ahmed Khan";
+    string color = "red";
+    bool canCode = true;
+    string[] students = ["Student1","Student2","Student3"];
+}
+
+<h1>My name is @username</h1>
+
+<p>Can Code: </p>
+@if (canCode)
+{
+    <p>Yes can code</p>
+}
+else
+{
+    <p>No cannot code</p>
+}
+
+@foreach (string student in students)
+{
+    <li>@student</li>
+}
+
+<p>Current date time is: @DateTime.Now</p>
+
+@if(color == "green")
+{
+    <p>Color is green</p>
+}else if(color == "red")
+{
+    <p>Color is red</p>
+}
+else
+{
+    <p>Can be any other color</p>
+}
+
+@* @{ canCode ? "<p>Yes</p>" : "<p>No</p>" } *@

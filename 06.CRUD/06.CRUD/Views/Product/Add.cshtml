@@ -1,0 +1,29 @@
+﻿@model _06.CRUD.ViewModels.AddProductViewModel;
+
+<h1 class="text-center my-5">Add new Product</h1>
+
+<div class="container">
+	<a class="btn btn-link" asp-controller="Product" asp-action="Index">View All Products</a>
+	<form asp-action="Add" method="post">
+		<div class="mb-3">
+			<input class="form-control" asp-for="ProductName" placeholder="Enter Product Name" />
+			<span asp-validation-for="ProductName"></span>
+		</div>
+
+		<div class="mb-3">
+			<textarea class="form-control" asp-for="ProductDescription" placeholder="Enter Product Description"></textarea>
+			<span asp-validation-for="ProductDescription"></span>
+		</div>
+
+		<div class="mb-3">
+			<input class="form-control" asp-for="Price" placeholder="Enter Product Price" />
+			<span asp-validation-for="Price"></span>
+		</div>
+
+		<div class="mb-3">
+			<button class="btn btn-outline-primary" type="submit">Click to add product</button>
+		</div>
+	</form>
+</div>
+
+

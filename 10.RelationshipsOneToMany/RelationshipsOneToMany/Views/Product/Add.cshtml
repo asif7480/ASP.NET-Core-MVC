@@ -1,0 +1,32 @@
+﻿@model RelationshipsOneToMany.ViewModels.AddProductViewModel;
+
+<h1 class="text-center my-5">Add new Product</h1>
+
+<form method="post" asp-action="Add">
+    <div class="mb-3">
+        <label>Product Name</label>
+        <input asp-for="ProductName" class="form-control" />
+        <span asp-validation-for="ProductName" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label>Price</label>
+        <input asp-for="Price" class="form-control" />
+        <span asp-validation-for="Price" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label>Category</label>
+        <select asp-for="CategoryId" class="form-control">
+            <option value="">-- Select Category --</option>
+            @foreach (var c in Model.Categories)
+            {
+                <option value="@c.Id">@c.CategoryName</option>
+            }
+        </select>
+    </div>
+
+    <div>
+        <button type="submit">click to add product</button>
+    </div>
+</form>

@@ -1,0 +1,22 @@
+﻿@model Authentication.ViewModels.LoginViewModel;
+
+<h1 class="text-center my-5">Login User</h1>
+
+<form asp-action="Login" method="post">
+	<div class="mb-3">
+		<input class="form-control" asp-for="Email" placeholder="Enter email" />
+		<span asp-validation-for="Email"></span>
+	</div>
+
+	<div class="mb-3">
+		<input class="form-control" asp-for="Password" placeholder="Enter password" />
+		<span asp-validation-for="Password"></span>
+	</div>
+
+	<div class="mb-3">
+		<button type="submit" class="btn btn-primary">Login</button>
+		<a asp-controller="Account" asp-action="Register">Don't have an account</a>
+	</div>
+
+	<div asp-validation-summary="All" class="text-danger"></div>
+</form>

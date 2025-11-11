@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\session2-razortemplatesyntax\\session2-razortemplatesyntax\\views\\category\\addcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|solutionrelative:session2-razortemplatesyntax\\views\\category\\addcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\session2-razortemplatesyntax\\session2-razortemplatesyntax\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|solutionrelative:session2-razortemplatesyntax\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\session2-razortemplatesyntax\\session2-razortemplatesyntax\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|solutionrelative:session2-razortemplatesyntax\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\session2-razortemplatesyntax\\session2-razortemplatesyntax\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|solutionrelative:session2-razortemplatesyntax\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\session2-razortemplatesyntax\\session2-razortemplatesyntax\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|solutionrelative:session2-razortemplatesyntax\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\session2-razortemplatesyntax\\session2-razortemplatesyntax\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|solutionrelative:session2-razortemplatesyntax\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\session2-razortemplatesyntax\\session2-razortemplatesyntax\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|solutionrelative:session2-razortemplatesyntax\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\session2-razortemplatesyntax\\session2-razortemplatesyntax\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|solutionrelative:session2-razortemplatesyntax\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\session2-razortemplatesyntax\\session2-razortemplatesyntax\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|solutionrelative:session2-razortemplatesyntax\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\session2-razortemplatesyntax\\session2-razortemplatesyntax\\views\\home\\example.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|solutionrelative:session2-razortemplatesyntax\\views\\home\\example.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\session2-razortemplatesyntax\\session2-razortemplatesyntax\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|solutionrelative:session2-razortemplatesyntax\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\session2-razortemplatesyntax\\session2-razortemplatesyntax\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|solutionrelative:session2-razortemplatesyntax\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|c:\\users\\teacher\\source\\repos\\06b2\u002B06b1\\session2-razortemplatesyntax\\session2-razortemplatesyntax\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F9D166F-5178-40F6-B5E1-DC6408905B0D}|Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax.csproj|solutionrelative:session2-razortemplatesyntax\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\Category\\AddCategory.cshtml",
+              "RelativeDocumentMoniker": "Session2-RazorTemplateSyntax\\Views\\Category\\AddCategory.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\Category\\AddCategory.cshtml",
+              "RelativeToolTip": "Session2-RazorTemplateSyntax\\Views\\Category\\AddCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T05:52:04.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Session2-RazorTemplateSyntax\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Session2-RazorTemplateSyntax\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T05:41:54.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Session2-RazorTemplateSyntax\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Session2-RazorTemplateSyntax\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T05:38:51.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Session2-RazorTemplateSyntax\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Session2-RazorTemplateSyntax\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T05:38:11.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Session2-RazorTemplateSyntax\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Session2-RazorTemplateSyntax\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T05:37:53.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Session2-RazorTemplateSyntax\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Session2-RazorTemplateSyntax\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T05:38:42.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "Session2-RazorTemplateSyntax\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "Session2-RazorTemplateSyntax\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T05:42:46.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Session2-RazorTemplateSyntax\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Session2-RazorTemplateSyntax\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T05:41:56.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Session2-RazorTemplateSyntax\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Session2-RazorTemplateSyntax\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T04:45:21.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Example.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\Home\\Example.cshtml",
+              "RelativeDocumentMoniker": "Session2-RazorTemplateSyntax\\Views\\Home\\Example.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\Home\\Example.cshtml",
+              "RelativeToolTip": "Session2-RazorTemplateSyntax\\Views\\Home\\Example.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T04:44:57.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Session2-RazorTemplateSyntax\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Session2-RazorTemplateSyntax\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T04:43:43.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Session2-RazorTemplateSyntax\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Session2-RazorTemplateSyntax\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T04:41:11.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Program.cs",
+              "RelativeDocumentMoniker": "Session2-RazorTemplateSyntax\\Program.cs",
+              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\06b2\u002B06b1\\Session2-RazorTemplateSyntax\\Session2-RazorTemplateSyntax\\Program.cs",
+              "RelativeToolTip": "Session2-RazorTemplateSyntax\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T04:37:03.077Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

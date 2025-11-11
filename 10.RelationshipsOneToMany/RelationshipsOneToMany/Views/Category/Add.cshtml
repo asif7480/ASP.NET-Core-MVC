@@ -1,0 +1,14 @@
+﻿@model RelationshipsOneToMany.ViewModels.AddCategoryViewModel;
+
+<h1 class="text-center my-5">Add Category</h1>
+<a asp-action="Index" asp-controller="Category">View all categories</a>
+
+<form method="post" asp-action="Add">
+	<div class="mb-3">
+		<input class="form-control" asp-for="CategoryName" placeholder="Enter category name" />
+	</div>
+
+	<div class="mb-3">
+		<input class="btn btn-primary" type="submit" value="click to add category"/>
+	</div>
+</form>

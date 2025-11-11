@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|c:\\users\\int\\documents\\04b1\\dotnet core\\rolebasedauth\\rolebasedauth\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|solutionrelative:rolebasedauth\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|c:\\users\\int\\documents\\04b1\\dotnet core\\rolebasedauth\\rolebasedauth\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|solutionrelative:rolebasedauth\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|c:\\users\\int\\documents\\04b1\\dotnet core\\rolebasedauth\\rolebasedauth\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|solutionrelative:rolebasedauth\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|c:\\users\\int\\documents\\04b1\\dotnet core\\rolebasedauth\\rolebasedauth\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|solutionrelative:rolebasedauth\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|c:\\users\\int\\documents\\04b1\\dotnet core\\rolebasedauth\\rolebasedauth\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|solutionrelative:rolebasedauth\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|c:\\users\\int\\documents\\04b1\\dotnet core\\rolebasedauth\\rolebasedauth\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|solutionrelative:rolebasedauth\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|c:\\users\\int\\documents\\04b1\\dotnet core\\rolebasedauth\\rolebasedauth\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|solutionrelative:rolebasedauth\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|c:\\users\\int\\documents\\04b1\\dotnet core\\rolebasedauth\\rolebasedauth\\viewmodels\\loginviewmodel.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|solutionrelative:rolebasedauth\\viewmodels\\loginviewmodel.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|c:\\users\\int\\documents\\04b1\\dotnet core\\rolebasedauth\\rolebasedauth\\views\\account\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|solutionrelative:rolebasedauth\\views\\account\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|c:\\users\\int\\documents\\04b1\\dotnet core\\rolebasedauth\\rolebasedauth\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|solutionrelative:rolebasedauth\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|c:\\users\\int\\documents\\04b1\\dotnet core\\rolebasedauth\\rolebasedauth\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D40B1BD2-7717-4FCD-997B-1EE9095B26E7}|RoleBasedAuth\\RoleBasedAuth.csproj|solutionrelative:rolebasedauth\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "RoleBasedAuth\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Controllers\\AccountController.cs*",
+              "RelativeToolTip": "RoleBasedAuth\\Controllers\\AccountController.cs*",
+              "ViewState": "AgIAADwAAAAAAAAAAAAwwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T05:10:01.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Program.cs",
+              "RelativeDocumentMoniker": "RoleBasedAuth\\Program.cs",
+              "ToolTip": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Program.cs",
+              "RelativeToolTip": "RoleBasedAuth\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwDYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T04:51:06.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedAuth\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "RoleBasedAuth\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T05:10:54.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "RoleBasedAuth\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "RoleBasedAuth\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T04:45:11.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "RoleBasedAuth\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "RoleBasedAuth\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T05:12:55.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedAuth\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "RoleBasedAuth\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T05:11:18.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Views\\Account\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedAuth\\Views\\Account\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Views\\Account\\Dashboard.cshtml",
+              "RelativeToolTip": "RoleBasedAuth\\Views\\Account\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T05:11:45.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedAuth\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "RoleBasedAuth\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T05:23:26.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginViewModel.cs.cs",
+              "DocumentMoniker": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\ViewModels\\LoginViewModel.cs.cs",
+              "RelativeDocumentMoniker": "RoleBasedAuth\\ViewModels\\LoginViewModel.cs.cs",
+              "ToolTip": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\ViewModels\\LoginViewModel.cs.cs",
+              "RelativeToolTip": "RoleBasedAuth\\ViewModels\\LoginViewModel.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T05:13:09.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\appsettings.json",
+              "RelativeDocumentMoniker": "RoleBasedAuth\\appsettings.json",
+              "ToolTip": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\appsettings.json",
+              "RelativeToolTip": "RoleBasedAuth\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-01T04:48:53.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "RoleBasedAuth\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\int\\Documents\\04b1\\dotnet core\\RoleBasedAuth\\RoleBasedAuth\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "RoleBasedAuth\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T04:44:36.918Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

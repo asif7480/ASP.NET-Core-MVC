@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|e:\\asp.net core mvc lectures\\relationshipsonetomany\\relationshipsonetomany\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|solutionrelative:relationshipsonetomany\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|e:\\asp.net core mvc lectures\\relationshipsonetomany\\relationshipsonetomany\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|solutionrelative:relationshipsonetomany\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|e:\\asp.net core mvc lectures\\relationshipsonetomany\\relationshipsonetomany\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|solutionrelative:relationshipsonetomany\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|e:\\asp.net core mvc lectures\\relationshipsonetomany\\relationshipsonetomany\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|solutionrelative:relationshipsonetomany\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|e:\\asp.net core mvc lectures\\relationshipsonetomany\\relationshipsonetomany\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|solutionrelative:relationshipsonetomany\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|e:\\asp.net core mvc lectures\\relationshipsonetomany\\relationshipsonetomany\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|solutionrelative:relationshipsonetomany\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|e:\\asp.net core mvc lectures\\relationshipsonetomany\\relationshipsonetomany\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|solutionrelative:relationshipsonetomany\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|e:\\asp.net core mvc lectures\\relationshipsonetomany\\relationshipsonetomany\\viewmodels\\addcategoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|solutionrelative:relationshipsonetomany\\viewmodels\\addcategoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|e:\\asp.net core mvc lectures\\relationshipsonetomany\\relationshipsonetomany\\viewmodels\\editcategoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|solutionrelative:relationshipsonetomany\\viewmodels\\editcategoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|e:\\asp.net core mvc lectures\\relationshipsonetomany\\relationshipsonetomany\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|solutionrelative:relationshipsonetomany\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|e:\\asp.net core mvc lectures\\relationshipsonetomany\\relationshipsonetomany\\views\\category\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B369DFE6-C0C7-47FE-AD15-C6068BC3DBD9}|RelationshipsOneToMany\\RelationshipsOneToMany.csproj|solutionrelative:relationshipsonetomany\\views\\category\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "RelationshipsOneToMany\\Models\\Product.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Models\\Product.cs",
+              "RelativeToolTip": "RelationshipsOneToMany\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T18:53:13.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "RelationshipsOneToMany\\Views\\Product\\Index.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "RelationshipsOneToMany\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T18:51:49.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "RelationshipsOneToMany\\Controllers\\ProductController.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "RelationshipsOneToMany\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T18:50:13.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditCategoryViewModel.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\ViewModels\\EditCategoryViewModel.cs",
+              "RelativeDocumentMoniker": "RelationshipsOneToMany\\ViewModels\\EditCategoryViewModel.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\ViewModels\\EditCategoryViewModel.cs",
+              "RelativeToolTip": "RelationshipsOneToMany\\ViewModels\\EditCategoryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T17:11:00.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "RelationshipsOneToMany\\Models\\Category.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Models\\Category.cs",
+              "RelativeToolTip": "RelationshipsOneToMany\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:50:36.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "RelationshipsOneToMany\\Controllers\\CategoryController.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "RelationshipsOneToMany\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAIwEoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:46:04.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Views\\Product\\Add.cshtml",
+              "RelativeDocumentMoniker": "RelationshipsOneToMany\\Views\\Product\\Add.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Views\\Product\\Add.cshtml",
+              "RelativeToolTip": "RelationshipsOneToMany\\Views\\Product\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T18:52:23.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddCategoryViewModel.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\ViewModels\\AddCategoryViewModel.cs",
+              "RelativeDocumentMoniker": "RelationshipsOneToMany\\ViewModels\\AddCategoryViewModel.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\ViewModels\\AddCategoryViewModel.cs",
+              "RelativeToolTip": "RelationshipsOneToMany\\ViewModels\\AddCategoryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:50:19.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "RelationshipsOneToMany\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "RelationshipsOneToMany\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T14:49:21.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "RelationshipsOneToMany\\Views\\Category\\Index.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "RelationshipsOneToMany\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T14:47:17.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Views\\Category\\Add.cshtml",
+              "RelativeDocumentMoniker": "RelationshipsOneToMany\\Views\\Category\\Add.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\RelationshipsOneToMany\\RelationshipsOneToMany\\Views\\Category\\Add.cshtml",
+              "RelativeToolTip": "RelationshipsOneToMany\\Views\\Category\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T14:48:11.815Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

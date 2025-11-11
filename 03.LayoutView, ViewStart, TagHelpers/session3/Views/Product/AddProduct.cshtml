@@ -1,0 +1,23 @@
+﻿@model Product;
+
+<h1 class="text-center my-5">Add new Product</h1>
+
+<div class="container">
+    <a class="btn btn-primary" asp-controller="Product" asp-action="Index">All products</a>
+
+    <form asp-controller="Product" asp-action="AddProduct" method="POST">
+        <div>
+            <input class="form-control" asp-for="ProductName" placeholder="Enter product name"/>
+            <span class="mt-2 text-danger" asp-validation-for="ProductName"></span>
+        </div>
+
+        <div>
+            <input class="form-control" asp-for="Price" placeholder="Enter product price"/>
+            <span class="mt-2 text-danger" asp-validation-for="Price"></span>
+        </div>
+
+        <div>
+            <input type="submit" value="Click to add product" />
+        </div>
+    </form>
+</div>

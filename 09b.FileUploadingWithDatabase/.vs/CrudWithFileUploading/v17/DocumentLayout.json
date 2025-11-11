@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|e:\\asp.net core mvc lectures\\crudwithfileuploading\\crudwithfileuploading\\views\\document\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|solutionrelative:crudwithfileuploading\\views\\document\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|e:\\asp.net core mvc lectures\\crudwithfileuploading\\crudwithfileuploading\\controllers\\documentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|solutionrelative:crudwithfileuploading\\controllers\\documentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|e:\\asp.net core mvc lectures\\crudwithfileuploading\\crudwithfileuploading\\views\\document\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|solutionrelative:crudwithfileuploading\\views\\document\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|e:\\asp.net core mvc lectures\\crudwithfileuploading\\crudwithfileuploading\\views\\document\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|solutionrelative:crudwithfileuploading\\views\\document\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|e:\\asp.net core mvc lectures\\crudwithfileuploading\\crudwithfileuploading\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|solutionrelative:crudwithfileuploading\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|e:\\asp.net core mvc lectures\\crudwithfileuploading\\crudwithfileuploading\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|solutionrelative:crudwithfileuploading\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|e:\\asp.net core mvc lectures\\crudwithfileuploading\\crudwithfileuploading\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|solutionrelative:crudwithfileuploading\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|e:\\asp.net core mvc lectures\\crudwithfileuploading\\crudwithfileuploading\\models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3945AABB-4022-4404-8B89-6EC6C40690AA}|CrudWithFileUploading\\CrudWithFileUploading.csproj|solutionrelative:crudwithfileuploading\\models\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\Views\\Document\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CrudWithFileUploading\\Views\\Document\\Edit.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\Views\\Document\\Edit.cshtml",
+              "RelativeToolTip": "CrudWithFileUploading\\Views\\Document\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-11T23:08:21.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\Views\\Document\\Add.cshtml",
+              "RelativeDocumentMoniker": "CrudWithFileUploading\\Views\\Document\\Add.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\Views\\Document\\Add.cshtml",
+              "RelativeToolTip": "CrudWithFileUploading\\Views\\Document\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-11T23:07:41.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\Views\\Document\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudWithFileUploading\\Views\\Document\\Index.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\Views\\Document\\Index.cshtml",
+              "RelativeToolTip": "CrudWithFileUploading\\Views\\Document\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-11T23:06:54.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DocumentController.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\Controllers\\DocumentController.cs",
+              "RelativeDocumentMoniker": "CrudWithFileUploading\\Controllers\\DocumentController.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\Controllers\\DocumentController.cs",
+              "RelativeToolTip": "CrudWithFileUploading\\Controllers\\DocumentController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAUwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T23:05:48.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\Program.cs",
+              "RelativeDocumentMoniker": "CrudWithFileUploading\\Program.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\Program.cs",
+              "RelativeToolTip": "CrudWithFileUploading\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T21:15:23.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\appsettings.json",
+              "RelativeDocumentMoniker": "CrudWithFileUploading\\appsettings.json",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\appsettings.json",
+              "RelativeToolTip": "CrudWithFileUploading\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-11T20:55:46.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Document.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\Models\\Document.cs",
+              "RelativeDocumentMoniker": "CrudWithFileUploading\\Models\\Document.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\Models\\Document.cs",
+              "RelativeToolTip": "CrudWithFileUploading\\Models\\Document.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T20:51:19.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CrudWithFileUploading\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\CrudWithFileUploading\\CrudWithFileUploading\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CrudWithFileUploading\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T20:50:06.04Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

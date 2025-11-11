@@ -1,0 +1,184 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|e:\\asp.net core mvc lectures\\06.crud\\06.crud\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|solutionrelative:06.crud\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|e:\\asp.net core mvc lectures\\06.crud\\06.crud\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|solutionrelative:06.crud\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|e:\\asp.net core mvc lectures\\06.crud\\06.crud\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|solutionrelative:06.crud\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|e:\\asp.net core mvc lectures\\06.crud\\06.crud\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|solutionrelative:06.crud\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|e:\\asp.net core mvc lectures\\06.crud\\06.crud\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|solutionrelative:06.crud\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|e:\\asp.net core mvc lectures\\06.crud\\06.crud\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|solutionrelative:06.crud\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|e:\\asp.net core mvc lectures\\06.crud\\06.crud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|solutionrelative:06.crud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|e:\\asp.net core mvc lectures\\06.crud\\06.crud\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|solutionrelative:06.crud\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|e:\\asp.net core mvc lectures\\06.crud\\06.crud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|solutionrelative:06.crud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|e:\\asp.net core mvc lectures\\06.crud\\06.crud\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAD059DD-F15D-43CB-A3AC-495FDE35EFA5}|06.CRUD\\06.CRUD.csproj|solutionrelative:06.crud\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "06.CRUD\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "06.CRUD\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T19:22:26.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "06.CRUD\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "06.CRUD\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAC8AAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T19:04:17.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "06.CRUD\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "06.CRUD\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T17:57:27.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Views\\Product\\Add.cshtml",
+              "RelativeDocumentMoniker": "06.CRUD\\Views\\Product\\Add.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Views\\Product\\Add.cshtml",
+              "RelativeToolTip": "06.CRUD\\Views\\Product\\Add.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T17:57:02.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "06.CRUD\\Views\\Product\\Index.cshtml",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "06.CRUD\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T17:55:56.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "06.CRUD\\Controllers\\ProductController.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Controllers\\ProductController.cs*",
+              "RelativeToolTip": "06.CRUD\\Controllers\\ProductController.cs*",
+              "ViewState": "AgIAACIAAAAAAAAAAAAIwCwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:53:53.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Program.cs",
+              "RelativeDocumentMoniker": "06.CRUD\\Program.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Program.cs",
+              "RelativeToolTip": "06.CRUD\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:46:05.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\appsettings.json",
+              "RelativeDocumentMoniker": "06.CRUD\\appsettings.json",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\appsettings.json",
+              "RelativeToolTip": "06.CRUD\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-26T17:38:40.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "06.CRUD\\Models\\Product.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Models\\Product.cs",
+              "RelativeToolTip": "06.CRUD\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:23:01.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "06.CRUD\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\ASP.NET Core MVC Lectures\\06.CRUD\\06.CRUD\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "06.CRUD\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:36:31.447Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
